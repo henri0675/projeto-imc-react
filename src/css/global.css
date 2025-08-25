@@ -1,0 +1,29 @@
+:root{
+    --fontcolor1: #fff;
+    --fontcolor2: #000;
+    --fontcolor3: #030456;
+    --fontcolor4: #2d30f0;
+    --fontcolor5: #f1e9e9;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+//responsividade
+@media (max-width: 500px){
+    .container{
+        justify-content: start;
+        padding: 15px;
+    }
+}
