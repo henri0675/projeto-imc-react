@@ -7,3 +7,7 @@
     text-decoration:underline;
     color: var(--fontcolor3);
 }
+
+.footer{
+    margin-top: 20px;
+}
