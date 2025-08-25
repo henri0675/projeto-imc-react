@@ -1,9 +1,9 @@
 :root{
-    --fontcolor1: #fff;
-    --fontcolor2: #000;
-    --fontcolor3: #030456;
-    --fontcolor4: #2d30f0;
-    --fontcolor5: #f1e9e9;
+    --fontcolor1: #000000;
+    --fontcolor2: #9f111b;
+    --fontcolor3: #b11623 ;
+    --fontcolor4: #292c37 ;
+    --fontcolor5: #cccccc;
 }
 
 *{
